@@ -1,0 +1,6 @@
+{
+  "name": "OpenFrame Dev Studio",
+  "description": "Independent software engineering, AI tools, and cybersecurity studio hub for OpenFrame Dev Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
